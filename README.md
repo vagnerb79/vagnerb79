@@ -21,3 +21,10 @@ Placar em tempo real para brincar de avistar carros coloridos — compartilhe a 
 ---
 
 *Obrigado pela visita! Fique à vontade para explorar meus repositórios.* 😊
+## 🐍 Minhas contribuições
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vagnerb79/vagnerb79/main/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vagnerb79/vagnerb79/main/github-contribution-grid-snake.svg">
+  <img alt="Animação da cobrinha comendo minhas contribuições no GitHub" src="https://raw.githubusercontent.com/vagnerb79/vagnerb79/main/github-contribution-grid-snake.svg">
+</picture>
