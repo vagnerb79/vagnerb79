@@ -1,16 +1,23 @@
-## Hi there 👋
+# Olá, eu sou o Vagner 👋
 
-<!--
-**vagnerb79/vagnerb79** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Tecnologia e desenvolvimento fazem parte do meu dia a dia — com background em desenvolvimento web full stack e qualidade de software (QA). Fora do código, sou 🎮 gamer e ⚽ apaixonado por futebol (vai, São Paulo! 🔴⚪⚫).
 
-Here are some ideas to get you started:
+## 🚀 Projeto em destaque
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚗 [Jogo dos carros coloridos](https://vagnerb79.github.io/jogo-dos-carros-coloridos/)
+
+Placar em tempo real para brincar de avistar carros coloridos — compartilhe a sala no WhatsApp e jogue com a família!
+
+👉 **[Jogar agora](https://vagnerb79.github.io/jogo-dos-carros-coloridos/)** · [Ver o código](https://github.com/vagnerb79/jogo-dos-carros-coloridos)
+
+## 🛠️ Interesses
+
+- 💻 Desenvolvimento web e JavaScript
+- 🧪 Testes e qualidade de software (QA)
+- 🤖 Automação
+- 🎮 Games e tecnologia em geral
+- ⚽ Futebol
+
+---
+
+*Obrigado pela visita! Fique à vontade para explorar meus repositórios.* 😊
