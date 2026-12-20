@@ -4,11 +4,11 @@
 
 ## 🚀 Projeto em destaque
 
-### 🚗 [Jogo dos carros coloridos](https://vagnerb79.github.io/jogo-dos-carros-coloridos/)
+### 🛒 [Carrinho Esperto](https://github.com/vagnerb79/lista-de-compras)
 
-Placar em tempo real para brincar de avistar carros coloridos — compartilhe a sala no WhatsApp e jogue com a família!
+Lista de compras de mercado com scanner de código de barras, soma de preços ao vivo, som de bip de caixa e alerta quando passa do orçamento.
 
-👉 **[Jogar agora](https://vagnerb79.github.io/jogo-dos-carros-coloridos/)** · [Ver o código](https://github.com/vagnerb79/jogo-dos-carros-coloridos)
+👉 **[Usar agora](https://vagnerb79.github.io/lista-de-compras/)** · [Ver o código](https://github.com/vagnerb79/lista-de-compras)
 
 ## 🛠️ Interesses
 
