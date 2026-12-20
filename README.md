@@ -1,6 +1,6 @@
 # Olá, eu sou o Vagner 👋
 
-💻 Tecnologia e desenvolvimento fazem parte do meu dia a dia — com background em desenvolvimento web full stack e qualidade de software (QA). Fora do código, sou 🎮 gamer e ⚽ apaixonado por futebol (vamo, TRICOLOR! 🔴⚪⚫).
+💻 Curto tecnologia e setup. Sou 🎮 gamer e ⚽ apaixonado por futebol (vamo, TRICOLOR! 🔴⚪⚫).
 
 ## 🚀 Projeto em destaque
 
@@ -12,9 +12,6 @@ Placar em tempo real para brincar de avistar carros coloridos — compartilhe a 
 
 ## 🛠️ Interesses
 
-- 💻 Desenvolvimento web e JavaScript
-- 🧪 Testes e qualidade de software (QA)
-- 🤖 Automação
 - 🎮 Games e tecnologia em geral
 - ⚽ Futebol
 
