@@ -20,7 +20,7 @@ Placar em tempo real para brincar de avistar carros coloridos — compartilhe a 
 
 ---
 
-*Obrigado pela visita! Fique à vontade para explorar meus repositórios.* 😊
+*Obrigado pela visita! Fique à vontade* 😊
 ## 🐍 Minhas contribuições
 
 <picture>
