@@ -1,6 +1,6 @@
 # Olá, eu sou o Vagner 👋
 
-💻 Tecnologia e desenvolvimento fazem parte do meu dia a dia — com background em desenvolvimento web full stack e qualidade de software (QA). Fora do código, sou 🎮 gamer e ⚽ apaixonado por futebol (vai, São Paulo! 🔴⚪⚫).
+💻 Tecnologia e desenvolvimento fazem parte do meu dia a dia — com background em desenvolvimento web full stack e qualidade de software (QA). Fora do código, sou 🎮 gamer e ⚽ apaixonado por futebol (vamo, TRICOLOR! 🔴⚪⚫).
 
 ## 🚀 Projeto em destaque
 
