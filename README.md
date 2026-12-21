@@ -1,6 +1,6 @@
 # Olá, eu sou o Vagner 👋
 
-💻 Curto tecnologia e setup. Sou 🎮 gamer e ⚽ apaixonado por futebol (vamo, TRICOLOR! 🔴⚪⚫).
+💻 Tecnologia e setup. 🎮 & ⚽ (vamo, TRICOLOR! 🔴⚪⚫).
 
 ## 🚀 Projeto em destaque
 
@@ -17,7 +17,7 @@ Lista de compras de mercado com scanner de código de barras, soma de preços ao
 
 ---
 
-*Obrigado pela visita! Fique à vontade* 😊
+*Obrigado pela visita!
 ## 🐍 Minhas contribuições
 
 <picture>
