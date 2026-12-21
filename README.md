@@ -21,7 +21,7 @@ Lista de compras de mercado com scanner de código de barras, soma de preços ao
 ## 🐍 Minhas contribuições
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vagnerb79/vagnerb79/main/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vagnerb79/vagnerb79/main/github-contribution-grid-snake.svg">
-  <img alt="Animação da cobrinha comendo minhas contribuições no GitHub" src="https://raw.githubusercontent.com/vagnerb79/vagnerb79/main/github-contribution-grid-snake.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vagnerb79/vagnerb79/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vagnerb79/vagnerb79/output/github-contribution-grid-snake.svg">
+  <img alt="Animação da cobrinha comendo minhas contribuições no GitHub" src="https://raw.githubusercontent.com/vagnerb79/vagnerb79/output/github-contribution-grid-snake.svg">
 </picture>
